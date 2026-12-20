@@ -1,0 +1,16 @@
+# Core data processing
+geopandas
+pandas
+numpy
+rasterio
+shapely
+pyproj
+
+# API and data download
+requests
+
+# Google Earth Engine and Google Drive API
+earthengine-api
+google-api-python-client
+google-auth
+google-auth-oauthlib
